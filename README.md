@@ -1,5 +1,11 @@
 # 💫 About Me:
 I’m a passionate developer who enjoys building, learning, and exploring new technologies. I love turning ideas into real-world projects and continuously improving my skills.
+🚀 Aspiring Data Scientist & AI/ML Engineer passionate about solving real-world problems using Machine Learning, Deep Learning, and Computer Vision.
+
+💻 Currently working on AI projects in anomaly detection, edge AI, and disaster prediction while exploring MLOps and Generative AI.
+
+🌱 Always learning, building, and open to collaboration on impactful open-source and AI projects.
+
 
 
 # 💻 Tech Stack:
